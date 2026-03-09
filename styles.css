@@ -1,0 +1,160 @@
+:root {
+  --bg: #080b1a;
+  --panel: #121737;
+  --text: #eef1ff;
+  --muted: #b8bfdf;
+  --primary: #5b7cfa;
+  --secondary: #30d5c8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top right, #192556, var(--bg) 40%);
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 90vh;
+  padding: 2rem 6vw 4rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.hero-content {
+  margin-top: 10vh;
+  max-width: 680px;
+}
+
+.eyebrow {
+  letter-spacing: 0.12em;
+  font-size: 0.82rem;
+  color: var(--secondary);
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(2.1rem, 5vw, 4rem);
+  line-height: 1.15;
+  margin: 0.5rem 0 1rem;
+}
+
+.subtitle {
+  color: var(--muted);
+  max-width: 58ch;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary), #7f55ff);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+.btn-secondary,
+.btn-outline {
+  color: var(--text);
+  border: 1px solid #4e5888;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.section {
+  padding: 4rem 6vw;
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: clamp(1.5rem, 3vw, 2.3rem);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #283062;
+  border-radius: 1rem;
+  padding: 1.2rem;
+}
+
+.card p {
+  color: var(--muted);
+}
+
+.metrics {
+  background: rgba(18, 23, 55, 0.55);
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.metric-grid div {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid #2a3367;
+  border-radius: 0.8rem;
+  padding: 1rem;
+}
+
+.metric-grid strong {
+  display: block;
+  font-size: 1.8rem;
+  color: var(--secondary);
+}
+
+.metric-grid span,
+.cta p {
+  color: var(--muted);
+}
+
+.cta {
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 1.2rem;
+  }
+
+  .hero-content {
+    margin-top: 8vh;
+  }
+}
